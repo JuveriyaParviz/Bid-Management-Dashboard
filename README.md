@@ -1,16 +1,76 @@
-# React + Vite
+# Logistics Bid Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive logistics bid management dashboard built using React JS and REST APIs. The application allows users to view bid listings, navigate to detailed bid pages, search bids by creator, and sort bids dynamically through an interactive dashboard interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* Dynamic bid listing dashboard
+* Bid detail page with routing
+* Search functionality
+* Sorting functionality
+* Sidebar navigation
+* Reusable React components
+* REST API integration
+* Responsive UI design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React JS
+* JavaScript
+* HTML5
+* CSS3
+* React Router DOM
+* REST API
+
+---
+
+## 📂 Project Structure
+
+```txt
+src/
+ ├── components/
+ │    ├── BidList
+ │    ├── BidRow
+ │    ├── BidDetails
+ │    └── Sidebar
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+```
+
+---
+
+## ⚙️ Installation
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 🌐 API Used
+
+```txt
+https://edtech-exam-api.vercel.app/api/bids
+```
+
+---
+
+## 📸 Functionalities
+
+* View all logistics bids
+* Navigate to bid details page
+* Search bids by creator name
+* Sort bids by oldest/newest
+* Dashboard sidebar navigation
+
+---
+
+## 👨‍💻 Author
+
+Juveriya Parviz
