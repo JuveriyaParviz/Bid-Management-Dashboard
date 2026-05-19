@@ -1,0 +1,17 @@
+.details-container {
+  padding: 20px;
+}
+
+.details-title {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.detail-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  line-height: 2;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
